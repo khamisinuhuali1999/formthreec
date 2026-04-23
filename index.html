@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NyumbaYangu | Uza na Kodisha Nyumba</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #2c3e50; /* Navy Blue */
+            --secondary-color: #27ae60; /* Green kwa ajili ya biashara */
+            --accent-color: #f39c12; /* Orange kwa vivutio */
+            --light-bg: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--primary-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            background: var(--secondary-color);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            display: inline-block;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background: #219150;
+        }
+
+        /* Nyumba Section */
+        .container {
+            padding: 50px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .price {
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .sale { background: var(--accent-color); }
+        .rent { background: var(--primary-color); }
+
+        /* Social Media Section */
+        .social-section {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 50px 5%;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 2rem;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+
+        .fa-tiktok:hover { color: #ff0050; }
+        .fa-facebook:hover { color: #1877f2; }
+        .fa-instagram:hover { color: #e4405f; }
+        .fa-youtube:hover { color: #ff0000; }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1a252f;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">NyumbaYangu</div>
+        <ul class="nav-links">
+            <li><a href="#">Nyumbani</a></li>
+            <li><a href="#nyumba">Zilizopo</a></li>
+            <li><a href="#social">Mitandao</a></li>
+            <li><a href="#">Wasiliana</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Pata Nyumba ya Ndoto Yako</h1>
+        <p>Tunakusaidia kupata makazi bora kwa bei nafuu nchini kote.</p>
+        <a href="#nyumba" class="btn">Angalia Nyumba</a>
+    </header>
+
+    <section class="container" id="nyumba">
+        <div class="section-title">
+            <h2>Nyumba Zinazouzwa na Kupangishwa</h2>
+            <p>Chagua inayokufaa leo</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=500&q=60" alt="Apartment">
+                <div class="card-content">
+                    <span class="status rent">Inapangishwa</span>
+                    <h3>Apartment ya Kisasa - Masaki</h3>
+                    <p class="price">TSH 800,000 / mwezi</p>
+                    <p><i class="fas fa-bed"></i> 3 Vyumba | <i class="fas fa-bath"></i> 2 Vyoo</p>
+                    <a href="#" class="btn" style="width: 100%; text-align: center;">Vipengele Zaidi</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=500&q=60" alt="House">
+                <div class="card-content">
+                    <span class="status sale">Inauzwa</span>
+                    <h3>Nyumba ya kifahari - Bunju</h3>
+                    <p class="price">TSH 150,000,000</p>
+                    <p><i class="fas fa-bed"></i> 4 Vyumba | <i class="fas fa-bath"></i> 3 Vyoo</p>
+                    <a href="#" class="btn" style="width: 100%; text-align: center;">Nunua Sasa</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=500&q=60" alt="Modern House">
+                <div class="card-content">
+                    <span class="status rent">Inapangishwa</span>
+                    <h3>Nyumba ya Kupanga - Arusha</h3>
+                    <p class="price">TSH 500,000 / mwezi</p>
+                    <p><i class="fas fa-bed"></i> 2 Vyumba | <i class="fas fa-bath"></i> 1 Chocho</p>
+                    <a href="#" class="btn" style="width: 100%; text-align: center;">Wasiliana</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-section" id="social">
+        <h2>Tufuate kwenye Mitandao ya Kijamii</h2>
+        <p>Tazama video za ndani za nyumba hizi kupitia kurasa zetu</p>
+        <div class="social-icons">
+            <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 NyumbaYangu Real Estate. Haki zote zimehifadhiwa.</p>
+    </footer>
+
+</body>
+</html>
